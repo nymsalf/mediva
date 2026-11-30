@@ -7,7 +7,7 @@
     <!-- Navbar -->
     <nav class="patient-navbar">
 
-        <a class="navbar-brand" href="{{ url('#') }}">
+        <a class="navbar-brand" href="{{ url('/patient') }}">
             <img src="{{ asset('images/logo.png') }}" alt="Mediva" class="logo-img">
         </a>
 
@@ -89,7 +89,7 @@
             </a>
 
 
-            <a href="patient/prescriptions" class="patient-card">
+            <a href="{{ url('/patient/prescriptions') }}" class="patient-card">
 
                 <div class="card-icon">
                     💊
@@ -100,6 +100,23 @@
 
                     <p>
                         Lihat resep dan obat yang diberikan dokter.
+                    </p>
+                </div>
+
+            </a>
+
+
+            <a href="{{ route('patient.orders.index') }}" class="patient-card">
+
+                <div class="card-icon">
+                    🛍️
+                </div>
+
+                <div>
+                    <h2>Riwayat Pesanan</h2>
+
+                    <p>
+                        Lihat daftar pembelian obat Anda di apotek.
                     </p>
                 </div>
 

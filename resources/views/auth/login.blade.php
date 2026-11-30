@@ -5,9 +5,9 @@
     <div class="auth-page">
         <div class="login-card">
 
-            <div class="login-logo">
+            <a href="{{ url('/') }}" class="login-logo">
                 MED<span>I</span>VA
-            </div>
+            </a>
 
             <h1>Selamat Datang</h1>
 
@@ -47,14 +47,14 @@
 
                 <div class="form-group">
                     <label for="password">Password</label>
-                   <input
-                   type="password"
-                   id="password"
-                   name="password"
-                   placeholder="masukkan password"
-                   autocomplete="current-password"
-                   required
-                >
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Masukkan password"
+                        autocomplete="current-password"
+                        required
+                    >
                 </div>
 
                 <button type="submit" class="primary-button">

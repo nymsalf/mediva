@@ -12,11 +12,11 @@
                 <span>Mediva Unsri Indralaya</span>
             </p>
         </div>
-
+        
         <div class="footer-col">
             <h4>FITUR</h4>
             <ul>
-                <li><a href="{{ url('/chat') }}">Chat dengan Dokter</a></li>
+                <li><a href="https://wa.me/6282180694895" target="_blank" rel="noopener">Chat dengan Dokter</a></li>
                 <li><a href="{{ url('/pharmacy') }}">Toko Kesehatan</a></li>
                 <li><a href="{{ url('/patient/appointments') }}">Jadwal Janji Temu</a></li>
                 <li><a href="{{ url('/login') }}">Berobat Sekarang</a></li>
@@ -26,10 +26,10 @@
         <div class="footer-col">
             <h4>TENTANG KAMI</h4>
             <ul>
-                <li><a href="#">Tentang Kami</a></li>
-                <li><a href="#">FAQ</a></li>
-                <li><a href="#">Status</a></li>
-                <li><a href="#">Kebijakan Privasi</a></li>
+                <li><a href="{{ url('/about-us') }}">Tentang Kami</a></li>
+                <li><a href="{{ url('/faq') }}">FAQ</a></li>
+                <li><a href="{{ url('/status') }}">Status</a></li>
+                <li><a href="{{ url('/privacy-policy') }}">Kebijakan Privasi</a></li>
             </ul>
         </div>
 

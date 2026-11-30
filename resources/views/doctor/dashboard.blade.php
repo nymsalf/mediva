@@ -105,6 +105,23 @@
 
             </a>
 
+
+            <a href="{{ route('doctor.orders.index') }}" class="doctor-card">
+
+                <div class="doctor-card-icon">
+                    💊
+                </div>
+
+                <div>
+                    <h2>Pesanan Obat</h2>
+
+                    <p>
+                        Konfirmasi dan selesaikan pesanan obat pasien.
+                    </p>
+                </div>
+
+            </a>
+
         </section>
 
 

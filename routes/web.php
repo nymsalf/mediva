@@ -14,9 +14,11 @@ use App\Http\Controllers\DoctorMedicalRecordIndexController;
 use App\Http\Controllers\DoctorPatientController;
 use App\Http\Controllers\DoctorPatientDetailController;
 use App\Http\Controllers\DoctorPrescriptionController;
+use App\Http\Controllers\DoctorOrderController;
 use App\Http\Controllers\PharmacyController;
 use App\Http\Controllers\PurchaseController;
 use App\Http\Controllers\OrderHistoryController;
+use App\Http\Controllers\StatusController;
 
 // Publik
 Route::get('/', fn () => view('dashboard'));
@@ -38,6 +40,20 @@ Route::post('/logout', [LoginController::class, 'logout']);
 
 Route::get('/register', [RegisterController::class, 'showRegister'])->name('register');
 Route::post('/register', [RegisterController::class, 'register']);
+
+Route::get('/about-us', function () {
+    return view('about-us.index');
+});
+
+Route::get('/faq', function () {
+    return view('faq.index');
+});
+
+Route::get('/status', [StatusController::class, 'index']);
+
+Route::get('/privacy-policy', function () {
+    return view('privacy-policy.index');
+});
 
 // Pasien
 Route::middleware(['auth', 'role:patient'])->prefix('patient')->group(function () {
@@ -93,4 +109,10 @@ Route::middleware(['auth', 'role:doctor'])
             '/medical-records',
             [DoctorMedicalRecordIndexController::class, 'index']
         );
+
+        Route::get('/orders', [DoctorOrderController::class, 'index'])
+            ->name('doctor.orders.index');
+
+        Route::patch('/orders/{id}/status', [DoctorOrderController::class, 'updateStatus'])
+            ->name('doctor.orders.updateStatus');
     });
