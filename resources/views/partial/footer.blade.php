@@ -12,7 +12,7 @@
                 <span>Mediva Unsri Indralaya</span>
             </p>
         </div>
-        
+
         <div class="footer-col">
             <h4>FITUR</h4>
             <ul>
@@ -22,7 +22,7 @@
                 <li><a href="{{ url('/login') }}">Berobat Sekarang</a></li>
             </ul>
         </div>
-        
+
         <div class="footer-col">
             <h4>TENTANG KAMI</h4>
             <ul>
@@ -39,7 +39,8 @@
             </div>
         </div>
 
-        <p class="footer-copyright">
+        <p class="footer-copy">
             &copy; 2026 Mediva. All rights reserved.
         </p>
     </div>
+</footer>
