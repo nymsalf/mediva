@@ -54,7 +54,7 @@
 
         <div class="features-grid">
             <div class="feature-card"
-            onclick="window.open('https://wa.me/628218069489', '_blank')"
+            onclick="window.open('https://wa.me/6282180694895', '_blank')"
             style="cursor: pointer;">
             <img src="{{ asset('images/doctor.png') }}" alt="Chat dengan Dokter">
             <h3>Chat dengan Dokter</h3>
